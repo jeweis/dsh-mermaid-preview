@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "title": "Mermaid 图表",
+    "description": "在会话中渲染 Mermaid 代码块，支持图表与源码切换、复制源码、下载 SVG 或 PNG、点击放大及缩放拖动。图表在本地渲染；流式接收期间显示源码。"
+  },
+  "preview": "图表", "source": "源码", "copy": "复制源码", "copied": "源码已复制",
+  "svg": "下载 SVG", "png": "下载 PNG", "expand": "放大查看", "close": "关闭",
+  "zoomIn": "放大", "zoomOut": "缩小", "reset": "适应窗口", "loading": "正在渲染图表…",
+  "streaming": "正在接收图表源码…", "renderError": "图表渲染失败，请检查 Mermaid 源码。",
+  "actionError": "操作失败", "downloaded": "已开始下载", "hint": "拖动平移 · Ctrl/⌘ + 滚轮缩放 · Esc 关闭",
+  "retry": "重试", "empty": "Mermaid 源码为空。", "rendered": "渲染完成"
+}

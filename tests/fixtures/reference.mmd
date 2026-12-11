@@ -1,0 +1,47 @@
+flowchart TB
+    subgraph Entry["用户入口"]
+        Web["网站<br/>浏览与购买"]
+        Admin["管理中心<br/>业务与平台配置"]
+        Chat["助手工作台<br/>对话与文件"]
+        IM["聊天软件<br/>渠道接入"]
+        Client["外部客户端"]
+    end
+    subgraph Server["Example Server · 模块化单体"]
+        API["接入层<br/>HTTP API 与身份认证"]
+        subgraph Features["独立业务能力"]
+            Shop["商城<br/>商品与订单"]
+            Assistant["通用助手<br/>会话与任务"]
+        end
+        MCP["工具协议接入"]
+        Adapter["业务集成适配器"]
+        Platform["平台适配器"]
+        Core["平台内核<br/>组织、权限与文件"]
+    end
+    subgraph Dependencies["存储与外部依赖"]
+        DB[("数据库<br/>模块数据与迁移")]
+        Files[("对象存储<br/>附件与文档")]
+        Models["模型供应商"]
+        Sandbox["执行环境"]
+        Services["外部服务"]
+    end
+    Web --> API
+    Admin --> API
+    Chat --> API
+    API --> Shop
+    API --> Assistant
+    API --> Core
+    IM --> Assistant
+    Client --> MCP
+    Assistant --> MCP
+    MCP --> Adapter
+    Adapter --> Shop
+    Shop --> Core
+    Assistant --> Platform
+    Platform --> Core
+    Shop --> DB
+    Assistant --> DB
+    Core --> DB
+    Core --> Files
+    Assistant --> Models
+    Assistant --> Sandbox
+    Shop --> Services

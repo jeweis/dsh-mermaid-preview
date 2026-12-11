@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "title": "Mermaid diagrams",
+    "description": "Render Mermaid code blocks in conversations. Switch between diagram and source, copy source, download SVG or PNG, and click to enlarge with zoom and pan. Rendering runs locally; incomplete streaming blocks remain readable as source."
+  },
+  "preview": "Diagram", "source": "Source", "copy": "Copy source", "copied": "Source copied",
+  "svg": "Download SVG", "png": "Download PNG", "expand": "Enlarge diagram", "close": "Close",
+  "zoomIn": "Zoom in", "zoomOut": "Zoom out", "reset": "Fit", "loading": "Rendering diagram…",
+  "streaming": "Receiving diagram source…", "renderError": "Unable to render. Check the Mermaid source.",
+  "actionError": "Action failed", "downloaded": "Download started", "hint": "Drag to pan · Ctrl/⌘ + scroll to zoom · Esc to close",
+  "retry": "Retry", "empty": "The Mermaid source is empty.", "rendered": "Rendered"
+}
