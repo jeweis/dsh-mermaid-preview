@@ -1,25 +1,59 @@
 {
   "name": "dsh-mermaid-preview",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Mermaid diagrams for DeepSeek Harness: preview, source, copy, SVG/PNG download and zoom.",
   "type": "module",
   "license": "MIT",
   "author": "Jewei",
-  "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "mermaid", "diagrams", "markdown", "svg"],
-  "repository": { "type": "git", "url": "git+https://github.com/jeweis/dsh-mermaid-preview.git" },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "mermaid",
+    "diagrams",
+    "markdown",
+    "svg"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeweis/dsh-mermaid-preview.git"
+  },
   "homepage": "https://github.com/jeweis/dsh-mermaid-preview#readme",
-  "bugs": { "url": "https://github.com/jeweis/dsh-mermaid-preview/issues" },
-  "engines": { "node": ">=22", "dsh": ">=0.2.2-rc.5" },
+  "bugs": {
+    "url": "https://github.com/jeweis/dsh-mermaid-preview/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.2-rc.5"
+  },
   "exports": {
     ".": "./index.js",
     "./client": "./dist/client.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
-  "files": ["index.js", "dist", "cordis.patch.yml", "locale", "icon.svg", "README.md", "LICENSE", "THIRD_PARTY_LICENSES.txt", "docs"],
+  "files": [
+    "index.js",
+    "dist",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_LICENSES.txt",
+    "docs"
+  ],
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
-    "client": { "platform": "web", "immediately": true, "inject": ["@deepseek-ai/dsh-client-ui-chat"] }
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat"
+      ]
+    }
   },
   "scripts": {
     "build": "node scripts/build.mjs",
@@ -35,11 +69,26 @@
     "@deepseek-ai/dsh-client-locale": ">=0.2.2-rc.5"
   },
   "peerDependenciesMeta": {
-    "@deepseek-ai/dsh-client-ui-chat": { "optional": true },
-    "@deepseek-ai/dsh-client-ui-slots": { "optional": true },
-    "@deepseek-ai/dsh-client-ui-theme": { "optional": true },
-    "@deepseek-ai/dsh-client-locale": { "optional": true }
+    "@deepseek-ai/dsh-client-ui-chat": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-slots": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-ui-theme": {
+      "optional": true
+    },
+    "@deepseek-ai/dsh-client-locale": {
+      "optional": true
+    }
   },
-  "devDependencies": { "dompurify": "3.5.1", "mermaid": "12.4.1", "esbuild": "0.28.2" },
-  "publishConfig": { "access": "public", "registry": "https://registry.npmjs.org/" }
+  "devDependencies": {
+    "dompurify": "3.5.1",
+    "mermaid": "12.4.1",
+    "esbuild": "0.28.2"
+  },
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
 }

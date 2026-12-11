@@ -1,4 +1,8 @@
-# Mermaid 图表 · DeepSeek Harness
+# dsh-mermaid-preview
+
+DeepSeek Harness 的 Mermaid 会话图表插件。
+
+[GitHub 源码](https://github.com/jeweis/dsh-mermaid-preview) · [npm 包](https://www.npmjs.com/package/dsh-mermaid-preview)
 
 在 DeepSeek Harness 会话中直接查看 Mermaid 图表，支持**图表 / 源码切换、复制源码、下载 SVG / PNG、点击放大与拖动缩放**。
 
@@ -22,7 +26,7 @@ github:jeweis/dsh-mermaid-preview
 
 GitHub 安装需要构建客户端，按 Harness 的提示授权构建脚本；npm 包包含构建产物。源码开发也可以先运行 `npm ci`，再通过“本地目录”添加。
 
-如果本机还在使用之前开发的本地 `dsh-mermaid`，安装本插件前请先停用旧包。建议每次只启用一个 Mermaid 渲染插件，避免争用相同的代码块插槽。
+建议每次只启用一个 Mermaid 渲染插件，避免多个插件争用相同的代码块插槽。
 
 ## 使用
 
@@ -55,9 +59,9 @@ flowchart LR
 
 ## 开发与许可
 
-构建、测试和验证边界见 [开发文档](docs/development.md)，发布流程见 [发布文档](docs/releasing.md)。
+构建、测试和验证边界见 [开发文档](https://github.com/jeweis/dsh-mermaid-preview/blob/main/docs/development.md)，发布流程见 [发布文档](https://github.com/jeweis/dsh-mermaid-preview/blob/main/docs/releasing.md)。
 
-本插件采用 [MIT License](LICENSE)。Mermaid、DOMPurify 及其他打包依赖的许可保存在 `THIRD_PARTY_LICENSES.txt`。
+本插件采用 [MIT License](https://github.com/jeweis/dsh-mermaid-preview/blob/main/LICENSE)。Mermaid、DOMPurify 及其他打包依赖的许可见 [第三方许可](https://github.com/jeweis/dsh-mermaid-preview/blob/main/THIRD_PARTY_LICENSES.txt)。
 
 ---
 
