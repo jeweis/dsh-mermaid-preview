@@ -6,9 +6,9 @@
   "license": "MIT",
   "author": "Jewei",
   "keywords": ["dsh-plugin", "deepseek-harness", "dsh", "mermaid", "diagrams", "markdown", "svg"],
-  "repository": { "type": "git", "url": "git+https://github.com/jeweis/dsh-mermaid.git" },
-  "homepage": "https://github.com/jeweis/dsh-mermaid#readme",
-  "bugs": { "url": "https://github.com/jeweis/dsh-mermaid/issues" },
+  "repository": { "type": "git", "url": "git+https://github.com/jeweis/dsh-mermaid-preview.git" },
+  "homepage": "https://github.com/jeweis/dsh-mermaid-preview#readme",
+  "bugs": { "url": "https://github.com/jeweis/dsh-mermaid-preview/issues" },
   "engines": { "node": ">=22", "dsh": ">=0.2.2-rc.5" },
   "exports": {
     ".": "./index.js",

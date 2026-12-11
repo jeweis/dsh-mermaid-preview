@@ -19,7 +19,7 @@ GitHub 安装使用自包含 `prepare` 构建，遵循 Harness 的构建授权�
 
 1. 在可信终端完成 npm 登录并核对 `dsh-mermaid-preview` 包的发布权限；不要将凭据写入仓库。
 2. 手动执行该包首次发布，验证精确版本元数据、tarball 内容与完整性。
-3. 在该 npm 包 Settings → Trusted Publisher 配置 GitHub Actions：仓库 `jeweis/dsh-mermaid`，工作流 `publish.yml`，Environment 留空，允许 publish。
+3. 在该 npm 包 Settings → Trusted Publisher 配置 GitHub Actions：仓库 `jeweis/dsh-mermaid-preview`，工作流 `publish.yml`，Environment 留空，允许 publish。
 4. 完成配置后设置仓库变量 `NPM_PUBLISH_ENABLED=true`。之后 main 的有效新版本经验证后自动使用 OIDC 发布，不使用 `NPM_TOKEN` 回退。
 5. 用真正的新版本验证 OIDC；重跑已发布版本只会跳过，不能证明发布权限已生效。
 

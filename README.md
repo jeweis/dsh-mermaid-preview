@@ -17,7 +17,7 @@ dsh-mermaid-preview
 也可输入 GitHub 安装目标：
 
 ```text
-github:jeweis/dsh-mermaid
+github:jeweis/dsh-mermaid-preview
 ```
 
 GitHub 安装需要构建客户端，按 Harness 的提示授权构建脚本；npm 包包含构建产物。源码开发也可以先运行 `npm ci`，再通过“本地目录”添加。

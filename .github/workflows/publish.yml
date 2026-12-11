@@ -33,7 +33,7 @@ jobs:
 
   publish:
     needs: verify
-    if: github.repository == 'jeweis/dsh-mermaid' && vars.NPM_PUBLISH_ENABLED == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.repository == 'jeweis/dsh-mermaid-preview' && vars.NPM_PUBLISH_ENABLED == 'true' && github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
