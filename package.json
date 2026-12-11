@@ -1,5 +1,5 @@
 {
-  "name": "@jeweis/dsh-mermaid",
+  "name": "dsh-mermaid-preview",
   "version": "0.1.2",
   "description": "Mermaid diagrams for DeepSeek Harness: preview, source, copy, SVG/PNG download and zoom.",
   "type": "module",

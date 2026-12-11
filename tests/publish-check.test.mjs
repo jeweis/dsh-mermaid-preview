@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { checkVersion } from '../scripts/publish-check.mjs';
-const pkg = { name: '@jeweis/dsh-mermaid', version: '0.1.2' };
+const pkg = { name: 'dsh-mermaid-preview', version: '0.1.2' };
 
 test('only a registry 404 permits a new publish', async () => {
   assert.equal(await checkVersion(pkg, async () => ({ status: 404 })), true);

@@ -1,4 +1,4 @@
 - insert:
-    - id: mermaid
-      name: '@jeweis/dsh-mermaid'
+    - id: mermaid-preview
+      name: dsh-mermaid-preview
       config: {}

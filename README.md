@@ -11,7 +11,7 @@
 打开 **插件 → 添加插件**，输入 npm 包名：
 
 ```text
-@jeweis/dsh-mermaid
+dsh-mermaid-preview
 ```
 
 也可输入 GitHub 安装目标：
@@ -22,7 +22,7 @@ github:jeweis/dsh-mermaid
 
 GitHub 安装需要构建客户端，按 Harness 的提示授权构建脚本；npm 包包含构建产物。源码开发也可以先运行 `npm ci`，再通过“本地目录”添加。
 
-如果已安装旧的本地 `dsh-mermaid`，先移除旧包再安装作用域包，避免同时启用两个版本。
+如果本机还在使用之前开发的本地 `dsh-mermaid`，安装本插件前请先停用旧包。建议每次只启用一个 Mermaid 渲染插件，避免争用相同的代码块插槽。
 
 ## 使用
 
@@ -61,4 +61,4 @@ flowchart LR
 
 ---
 
-**English:** A Mermaid diagram plugin for DeepSeek Harness. Switch between preview and source, copy code, export SVG/PNG, and open a zoomable viewer. Install `@jeweis/dsh-mermaid` through **Plugins → Add plugin**. The controls appear above Mermaid code blocks in conversations. Rendering is local and follows the host light/dark theme.
+**English:** A Mermaid diagram plugin for DeepSeek Harness. Switch between preview and source, copy code, export SVG/PNG, and open a zoomable viewer. Install `dsh-mermaid-preview` through **Plugins → Add plugin**. The controls appear above Mermaid code blocks in conversations. Rendering is local and follows the host light/dark theme.

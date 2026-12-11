@@ -7,7 +7,7 @@ import css from './style.css';
 import { clampZoom, pngBlob, saveBlob, svgDocument } from './export.js';
 import { createRenderQueue } from './render-queue.js';
 
-const ID = 'dsh-mermaid';
+const ID = 'dsh-mermaid-preview';
 const enqueueRender = createRenderQueue();
 
 function useSvgImage(svg) {
